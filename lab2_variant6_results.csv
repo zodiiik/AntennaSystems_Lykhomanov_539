@@ -1,0 +1,14 @@
+﻿plane,parameter,angle_deg,amplitude,level_db
+H,half_power,33.033598,0.707107,-3.010300
+H,HPBW,66.067196,,
+H,null,50.478804,0,-inf
+H,null,74.173380,0,-inf
+H,sidelobe_1,61.416762,0.223412,-13.017854
+H,sidelobe_2,84.073857,0.139602,-17.102177
+E,half_power,27.867287,0.707107,-3.010300
+E,HPBW,55.734574,,
+E,null,50.478804,0,-inf
+E,null,74.173380,0,-inf
+E,null,90.000000,0,-inf
+E,sidelobe_1,59.579433,0.091860,-20.737465
+E,sidelobe_2,80.226037,0.015628,-36.121988
